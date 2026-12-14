@@ -58,3 +58,4 @@ fi
 echo "--- THONG TIN MANG ---"
 ip -br addr
 ss -tuln
+uptime -p
