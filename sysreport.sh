@@ -54,3 +54,7 @@ if [ "$DISK_USAGE" -gt 80 ]; then
 else
     echo "Ổ đĩa ổn định (${DISK_USAGE}%)"
 fi
+
+echo "--- THONG TIN MANG ---"
+ip -br addr
+ss -tuln
