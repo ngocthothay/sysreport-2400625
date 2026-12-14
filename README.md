@@ -1,4 +1,4 @@
-# Sysreport
+# Sysreport - Nhanh Main
 
 Cong cu thu thap thong tin he thong Linux va xuat bao cao.
 
